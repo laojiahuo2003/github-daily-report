@@ -5,7 +5,361 @@
     <link>https://github.com/laojiahuo2003/github-daily-report</link>
     <description>每日 GitHub 趋势、飙升榜与新项目发现（09:00 / 18:00 更新）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:57:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:58:58 GMT</lastBuildDate>
+    <item>
+      <title>GitHub 每日报告 - 2026-12-25</title>
+      <link>https://github.com/laojiahuo2003/github-daily-report/blob/main/reports/2026-12-25_00-58.md</link>
+      <guid>https://github.com/laojiahuo2003/github-daily-report/blob/main/reports/2026-12-25_00-58.md</guid>
+      <description><![CDATA[
+# GitHub 每日报告 - 2026-12-25
+
+---
+
+## 🏆 今日最佳项目
+
+**[stablyai/orca](https://github.com/stablyai/orca)**
+
+- ⭐ 总星标：210.3k
+- 🔺 今日增长：+3015
+- 💻 语言：TypeScript
+- 🗂️ 分类：🤖 AI / LLM
+- 📝 简介：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+
+## 📊 今日飙升榜
+
+| 排名 | 项目 | 今日增长 | 总⭐ | 语言 | 分类 | 简介 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 🔺3015 | 210.3k | TypeScript | 🤖 AI / LLM | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,  |
+| 2 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 🔺1654 | 12k | Python | 🤖 AI / LLM | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 🔺1267 | 169.6k | Python | 🤖 AI / LLM | An AI skill that provides design intelligence for building professional UI/UX ac |
+| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔺1050 | 110.6k | TypeScript | 🤖 AI / LLM | The best way to control Claude Code, Codex and more from any computer or phone |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 🔺851 | 9.6k | Python | 🤖 AI / LLM | Reverse engineer any website into a typed API client. Works with Claude Code, Co |
+| 6 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 🔺550 | 9.2k | JavaScript | 🤖 AI / LLM | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 7 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 🔺447 | 101.7k | Python | 📦 其他 | real time face swap and one-click video deepfake with only a single image |
+| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 🔺440 | 60.7k | Go | 🤖 AI / LLM | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c |
+| 9 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 🔺429 | 8.3k | TypeScript | 🛠️ 开发工具 | A lightweight sandboxing tool for enforcing filesystem and network restrictions  |
+| 10 | [earendil-works/pi](https://github.com/earendil-works/pi) | 🔺424 | 129.3k | TypeScript | 🤖 AI / LLM | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 11 | [anthropics/skills](https://github.com/anthropics/skills) | 🔺417 | 211.7k | Python | 🤖 AI / LLM | Public repository for Agent Skills |
+| 12 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 🔺378 | 14k | Rust | 🤖 AI / LLM | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite |
+| 13 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 🔺360 | 16.7k | Python | 🤖 AI / LLM | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese |
+| 14 | [google/skills](https://github.com/google/skills) | 🔺265 | 27.3k | Python | 🤖 AI / LLM | Agent Skills for Google products and technologies |
+| 15 | [f/prompts.chat](https://github.com/f/prompts.chat) | 🔺146 | 180.9k | MDX | 📚 学习资源 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co |
+
+## 🔥 热门项目 · 按分类
+
+### 🤖 AI / LLM
+
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** ⭐169.6k `今日` `Python`
+  > An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- **[google-gemini/demolab](https://github.com/google-gemini/demolab)** ⭐9.2k `今日` `JavaScript`
+  > Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- **[google/skills](https://github.com/google/skills)** ⭐27.3k `今日` `Python`
+  > Agent Skills for Google products and technologies
+- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** ⭐12k `今日` `Python`
+  > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated
+- **[earendil-works/pi](https://github.com/earendil-works/pi)** ⭐129.3k `今日` `TypeScript`
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐210.3k `今日` `TypeScript`
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,
+- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** ⭐9.6k `今日` `Python`
+  > Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** ⭐60.7k `今日` `Go`
+  > Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines
+
+### 🛠️ 开发工具
+
+- **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** ⭐8.3k `今日` `TypeScript`
+  > A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, 
+- **[anomalyco/rune](https://github.com/anomalyco/rune)** ⭐14.4k `本周` `Rust`
+  > Rune: Native UI framework
+
+### 🎨 前端 / UI
+
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** ⭐145.6k `本月`
+  > A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agen
+- **[thesysdev/openui](https://github.com/thesysdev/openui)** ⭐25.2k `本月` `TypeScript`
+  > The Open Standard for Generative UI
+
+### 📚 学习资源
+
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** ⭐180.9k `今日` `MDX`
+  > f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+
+### 📦 其他
+
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** ⭐101.7k `今日` `Python`
+  > real time face swap and one-click video deepfake with only a single image
+- **[x119/OpenIHU](https://github.com/x119/OpenIHU)** ⭐201 `今日` `Python`
+  > Take control of your Volvo.
+- **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** ⭐35.9k `本周` `Rust`
+  > 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+- **[commaai/openpilot](https://github.com/commaai/openpilot)** ⭐66.7k `本周` `Python`
+  > openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported car
+- **[immich-app/immich](https://github.com/immich-app/immich)** ⭐123.8k `本周` `TypeScript`
+  > High performance self-hosted photo and video management solution.
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** ⭐49.8k `本月` `Python`
+  > Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+- **[cursor/plugins](https://github.com/cursor/plugins)** ⭐27.6k `本月` `TypeScript`
+  > Cursor plugin specification and official plugins
+
+## 🌱 新项目速递 · 按分类（近 7 天创建）
+
+### 🤖 AI / LLM
+
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐24k 📅2026-12-19
+  > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐2.5k 📅2026-12-19 `Swift`
+  > A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actio
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐1.8k 📅2026-12-19 `TypeScript`
+  > Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri
+- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐1.8k 📅2026-12-24
+  > Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐1.5k 📅2026-12-21 `Python`
+  > Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex 
+- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐1.2k 📅2026-12-22 `Python`
+  > AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/S
+
+### 🔒 网络安全
+
+- **[soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS)** ⭐985 📅2026-12-19 `Swift`
+  > 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 
+- **[cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation)** ⭐576 📅2026-12-20
+  > Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS 
+
+### 🛠️ 开发工具
+
+- **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** ⭐1.5k 📅2026-12-19 `HTML`
+  > Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 depende
+- **[ArcticDictatorVeil/Lossless-Scaling-Desktop](https://github.com/ArcticDictatorVeil/Lossless-Scaling-Desktop)** ⭐570 📅2026-12-24 `HTML`
+  > Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for
+- **[ktiays/UiUi](https://github.com/ktiays/UiUi)** ⭐482 📅2026-12-21 `C++`
+  > UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass m
+
+### 🎨 前端 / UI
+
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐4.1k 📅2026-12-21 `Python`
+  > A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+### ⚙️ 系统 / 网络
+
+- **[Reukix/Reloc2](https://github.com/Reukix/Reloc2)** ⭐557 📅2026-12-22 `Go`
+  > Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy
+- **[imetn/homelab-os](https://github.com/imetn/homelab-os)** ⭐465 📅2026-12-23 `Go`
+  > OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
+
+### 📚 学习资源
+
+- **[math-fournity/jailbreaks](https://github.com/math-fournity/jailbreaks)** ⭐446 📅2026-12-20
+  > 破甲资源收藏
+
+---
+
+## 🔍 探索发现
+
+*按语言和主题探索的新项目*
+
+### TypeScript 新项目
+
+- **[erkamyaman/blood-native](https://github.com/erkamyaman/blood-native)** ⭐89 📅2026-12-24 `TypeScript`
+  > Write iOS and Android apps in Blood. Real native views, run with Expo.
+- **[zernio-dev/madison](https://github.com/zernio-dev/madison)** ⭐160 📅2026-12-23 `TypeScript`
+  > Madison is an open source AI agent for your Google and Meta ads
+- **[charles-grove/grove](https://github.com/charles-grove/grove)** ⭐111 📅2026-12-23 `TypeScript`
+  > Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.
+- **[atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch)** ⭐151 📅2026-12-23 `TypeScript`
+  > Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshot
+- **[GenesysBrainLLD/brain_core](https://github.com/GenesysBrainLLD/brain_core)** ⭐71 📅2026-12-21 `TypeScript`
+  > Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access con
+- **[MateuszJuszczyk/t3-openbot](https://github.com/MateuszJuszczyk/t3-openbot)** ⭐101 📅2026-12-21 `TypeScript`
+  > Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3
+- **[leofrichudde/Devroft](https://github.com/leofrichudde/Devroft)** ⭐136 📅2026-12-22 `TypeScript`
+  > A Windows workspace for local projects, npm services, Git, GitHub and Docker. Built with Rust, Tauri and React. Formerly
+- **[nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)** ⭐300 📅2026-12-22 `TypeScript`
+  > Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中
+
+### Go 新项目
+
+- **[taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)** ⭐296 📅2026-12-23 `Go`
+  > GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog exp
+- **[Limbo0x01/osm](https://github.com/Limbo0x01/osm)** ⭐107 📅2026-12-21 `Go`
+  > AI bug bounty agent for your terminal (bugbounty, pentesting, CTF). Does recon, hunts for bugs and proves IDOR, XSS and 
+- **[kitcatdorotea411/codebuddy-cn-ai-ide](https://github.com/kitcatdorotea411/codebuddy-cn-ai-ide)** ⭐31 📅2026-12-23 `Go`
+  > CodeBuddy CN AI IDE is Tencent Cloud's AI-native IDE powered by HunYuan and DeepSeek models for natural-language coding,
+- **[shadowmoonpig1/esolang-interpreter-tool](https://github.com/shadowmoonpig1/esolang-interpreter-tool)** ⭐16 📅2026-12-23 `Go`
+  > Esolang Interpreter Tool executes code written in esoteric programming languages—such as Brainfuck, Befunge, and Deadfis
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐181 📅2026-12-24 `Go`
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- **[open-mexico/mcp](https://github.com/open-mexico/mcp)** ⭐15 📅2026-12-19 `Go`
+  > Servidor MCP unificado para consultar los datos abiertos de México desde Claude, ChatGPT, Cursor y VS Code: hasta 31 fue
+- **[texauhq/texau](https://github.com/texauhq/texau)** ⭐89 📅2026-12-21 `Go`
+  > Open source Clay alternative. Self-hosted lead enrichment and GTM automation with tables, AI columns and waterfalls
+- **[MuyleangIng/khmer-font](https://github.com/MuyleangIng/khmer-font)** ⭐14 📅2026-12-23 `Go`
+  > Joined Khmer in any terminal: choose a Khmer font and type
+
+### Rust 新项目
+
+- **[linda-io-03/u-he-more-feedback-machine-2065](https://github.com/linda-io-03/u-he-more-feedback-machine-2065)** ⭐181 📅2026-12-22 `Rust`
+  > u-he More Feedback Machine 2065 continues the company's delay processor line for Windows users, with dual delay lines an
+- **[jose-phillips-72/oeksound-bloom](https://github.com/jose-phillips-72/oeksound-bloom)** ⭐179 📅2026-12-22 `Rust`
+  > Oeksound Bloom builds on the Helsinki developer's adaptive processor for Windows, with a single tone control that reshap
+- **[OldQuietRiver6673/soundtoys-echoboy-jr](https://github.com/OldQuietRiver6673/soundtoys-echoboy-jr)** ⭐178 📅2026-12-22 `Rust`
+  > Soundtoys Echoboy Jr is a delay plugin that models vintage echo hardware to add repeat effects to vocals and instruments
+- **[quang-song/tokyo-dawn-labs-tdr-proximity](https://github.com/quang-song/tokyo-dawn-labs-tdr-proximity)** ⭐177 📅2026-12-22 `Rust`
+  > Tokyo Dawn Labs TDR Proximity brings the company's proximity effect processor to Windows, with low-end shaping and dista
+- **[busrajiang/gforce-minimonsta-2](https://github.com/busrajiang/gforce-minimonsta-2)** ⭐177 📅2026-12-22 `Rust`
+  > For synth programmers and sound designers, Gforce Minimonsta 2 emulates the Minimoog Model D with a modular control set 
+- **[GreenCoreFast/gpt-researcher](https://github.com/GreenCoreFast/gpt-researcher)** ⭐176 📅2026-12-22 `Rust`
+  > Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.
+- **[OLDSEASAND09/arturia-dist-tube-culture](https://github.com/OLDSEASAND09/arturia-dist-tube-culture)** ⭐176 📅2026-12-22 `Rust`
+  > Saturates and shapes tracks with tube, warm and harmonic distortion in the Windows audio plugin Arturia Dist Tube Cultur
+- **[Amina3266/ray-serve](https://github.com/Amina3266/ray-serve)** ⭐175 📅2026-12-22 `Rust`
+  > Ray Serve; scalable model serving library for Python; composable deployment graphs, autoscaling replicas and request bat
+
+### Topic: automation
+
+- **[voyager67/freefall-windows](https://github.com/voyager67/freefall-windows)** ⭐14 📅2026-12-23 `Python`
+  > 🪂 Freefall for Windows — The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. Vo
+- **[venkatasaichadalavada/asku-pilot](https://github.com/venkatasaichadalavada/asku-pilot)** ⭐16 📅2026-12-23 `TypeScript`
+  > Free, open source assistant that uses your computer for you, on macOS and Windows. Say it or type it, and Asku does it, 
+- **[sommons-1589/headhunter-ai-job-search-agent](https://github.com/sommons-1589/headhunter-ai-job-search-agent)** ⭐69 📅2026-12-23 `Rust`
+  > HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across 
+- **[oldfast1998/superagi](https://github.com/oldfast1998/superagi)** ⭐172 📅2026-12-22 `Rust`
+  > Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.
+- **[AdamBoulton/dacia-api](https://github.com/AdamBoulton/dacia-api)** ⭐17 📅2026-12-22 `Python`
+  > Dacia API: zero-dependency Python CLI, AI agent skill & Home Assistant integration for live battery, range, charging, cl
+- **[gouzikit/loop](https://github.com/gouzikit/loop)** ⭐70 📅2026-12-20 `JavaScript`
+  > Loop (回环): Multi-account AI coding orchestrator, quota rotation & cross-device control console for Claude Code, Codex & 
+- **[vunokfertoas/desktop-app](https://github.com/vunokfertoas/desktop-app)** ⭐66 📅2026-12-20 `Python`
+  > Turn any website into a lightweight desktop app config — window size, tray, shortcuts and build command — with the Deskt
+- **[zaserbinomk/image-generation](https://github.com/zaserbinomk/image-generation)** ⭐66 📅2026-12-20 `Python`
+  > Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Imag
+
+### Python 新项目
+
+- **[bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)** ⭐254 📅2026-12-23 `Python`
+  > DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
+- **[hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia)** ⭐186 📅2026-12-23 `Python`
+  > GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
+- **[OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)** ⭐275 📅2026-12-22 `Python`
+  > Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.
+- **[cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises)** ⭐288 📅2026-12-23 `Python`
+  > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+- **[CheshireMew/character-3d](https://github.com/CheshireMew/character-3d)** ⭐211 📅2026-12-23 `Python`
+  > 让 AI 助手对照角色原画制作和修正可编辑的 Blender 模型，并整理可按部件查图的建模指导手册。
+- **[Xin200203/UMI-GT](https://github.com/Xin200203/UMI-GT)** ⭐169 📅2026-12-23 `Python`
+  > UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations
+- **[agentex-ai/SonicDecision](https://github.com/agentex-ai/SonicDecision)** ⭐173 📅2026-12-20 `Python`
+  > 🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, multimodal & 5-language SDKs). 纯 JEPA
+- **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** ⭐285 📅2026-12-19 `Python`
+  > Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit mo
+
+### Topic: developer-tools
+
+- **[diasartem381/pipedream-mcp](https://github.com/diasartem381/pipedream-mcp)** ⭐173 📅2026-12-22 `Rust`
+  > Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, a
+- **[liromanov2002/agent-e](https://github.com/liromanov2002/agent-e)** ⭐172 📅2026-12-22 `Rust`
+  > Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.
+- **[barbar4-wang1992/swe-agent](https://github.com/barbar4-wang1992/swe-agent)** ⭐171 📅2026-12-22 `Rust`
+  > Swe Agent is a coding agent that takes a GitHub issue and opens a pull request with the fix, running tests along the way
+- **[FreeServerSlow445/fleet-ai](https://github.com/FreeServerSlow445/fleet-ai)** ⭐170 📅2026-12-22 `Rust`
+  > Tracks and dispatches mixed fleets of vehicles and drones from a single operations console in Fleet AI.
+- **[newshellowl9899/copilot-instructions](https://github.com/newshellowl9899/copilot-instructions)** ⭐170 📅2026-12-22 `Rust`
+  > Copilot Instructions is a community repository collecting reusable custom instruction files for GitHub Copilot, with tem
+- **[Avci-farai413/openrouter-sdk](https://github.com/Avci-farai413/openrouter-sdk)** ⭐169 📅2026-12-22 `Rust`
+  > Streams chat completions and model listings across providers through a typed client library for Openrouter Sdk
+- **[Foxsunnew963/xfer-serum](https://github.com/Foxsunnew963/xfer-serum)** ⭐169 📅2026-12-22 `Rust`
+  > Xfer Serum is Xfer Records' wavetable synth for Windows sound designers, built around a dual-oscillator wavetable engine
+- **[JIA-ISABELLA/codestory-aide](https://github.com/JIA-ISABELLA/codestory-aide)** ⭐169 📅2026-12-22 `Rust`
+  > Codestory Aide is a code documentation generator for Windows projects. Supports source analysis, inline comment drafting
+
+### Topic: productivity
+
+- **[Nuneskhanh1/boltai](https://github.com/Nuneskhanh1/boltai)** ⭐168 📅2026-12-22 `Rust`
+  > Boltai is a desktop AI chat client for macOS and Windows. Supports multiple AI providers, custom prompt libraries and lo
+- **[Gunes91/raycast-ai](https://github.com/Gunes91/raycast-ai)** ⭐167 📅2026-12-22 `Rust`
+  > Launches AI commands, chat and extensions from the keyboard with Raycast AI.
+- **[Chauhanfatih/cursor-project-rules](https://github.com/Chauhanfatih/cursor-project-rules)** ⭐165 📅2026-12-22 `Rust`
+  > Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across wor
+- **[PanShan2002/copilot-workspace](https://github.com/PanShan2002/copilot-workspace)** ⭐163 📅2026-12-22 `Rust`
+  > For developers triaging GitHub issues, Copilot Workspace is the agentic environment that turns an issue into an editable
+- **[Mariowatson09/marvin-ai](https://github.com/Mariowatson09/marvin-ai)** ⭐161 📅2026-12-22 `Rust`
+  > For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant that answers questions and 
+- **[Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules)** ⭐160 📅2026-12-22 `Rust`
+  > For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and co
+- **[hui-labs/gpt-pilot](https://github.com/hui-labs/gpt-pilot)** ⭐154 📅2026-12-22 `Rust`
+  > For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a written
+- **[Neeeophytee/last-1-year](https://github.com/Neeeophytee/last-1-year)** ⭐9 📅2026-12-24 `Python`
+  > 13 AI agent skills to review your year using selected calendars, notes, emails, commits and conversations. Discover over
+
+### Topic: artificial-intelligence
+
+- **[marina-kaya2000/litserve](https://github.com/marina-kaya2000/litserve)** ⭐165 📅2026-12-22 `Rust`
+  > LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers beh
+- **[pixelgood8656/devika](https://github.com/pixelgood8656/devika)** ⭐163 📅2026-12-22 `Rust`
+  > For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it 
+- **[coolriversync/mirascope](https://github.com/coolriversync/mirascope)** ⭐154 📅2026-12-22 `Rust`
+  > Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured respons
+- **[Tech-Side-Quest/phantom](https://github.com/Tech-Side-Quest/phantom)** ⭐16 📅2026-12-23 `Python`
+  > Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping con
+- **[Dionyz0z/TagAll](https://github.com/Dionyz0z/TagAll)** ⭐10 📅2026-12-21 `TypeScript`
+  > Local AI image tagger, hybrid search engine (tags, OCR & semantic meaning), and smart Booru-style renamer built with nat
+- **[panaversity/learn-ai-vs-ai-cybersecurity](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)** ⭐19 📅2026-12-20 `Python`
+  > Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole e
+- **[getfreecg/freeCG](https://github.com/getfreecg/freeCG)** ⭐4 📅2026-12-21 `Rust`
+  > A map of your code for coding agents. Local, fast and checked against real compilers. MCP server and CLI in Rust, with a
+- **[HaoyanZhang123/zhanghaoyan-learning-library](https://github.com/HaoyanZhang123/zhanghaoyan-learning-library)** ⭐4 📅2026-12-21
+  > Eight self-study textbooks on AI, data, biology, engineering and product thinking. 八本 AI／数据／生物／工程／产品方向的自学教材。
+
+### Topic: machine-learning
+
+- **[ngtiendong/Deskcheck](https://github.com/ngtiendong/Deskcheck)** ⭐7 📅2026-12-20 `Python`
+  > Command-line checker for LaTeX papers before ICML 2027 and ACL ARR: page limit, required sections, anonymity leaks, hidd
+- **[Yash-1511/speech-from-scratch](https://github.com/Yash-1511/speech-from-scratch)** ⭐4 📅2026-12-19 `HTML`
+  > Learn how speech recognition works, from a raw sound wave to a speech-to-text model you train yourself. 46 interactive l
+- **[rrandazzo1-sketch/performance-meter](https://github.com/rrandazzo1-sketch/performance-meter)** ⭐9 📅2026-12-22 `Java`
+  > Misuratore di performance aziendali basato sulla Digital Balanced Scorecard: 39 KPI su 4 prospettive, previsioni a 12 me
+- **[ChaoanLi/PaperArsenal](https://github.com/ChaoanLi/PaperArsenal)** ⭐8 📅2026-12-19 `Python`
+  > Autonomous research and verification toolkit for quantitative papers: idea discovery, Lean 4 & data checks, and blind mu
+- **[akshatkumark94-dotcom/Freezedesk](https://github.com/akshatkumark94-dotcom/Freezedesk)** ⭐6 📅2026-12-22 `Python`
+  > Money-mule detection and response for Indian banks: catches mules (PR-AUC 0.746 on 400M real transactions), holds only t
+- **[aryan0078/qwen4-coding-lab](https://github.com/aryan0078/qwen4-coding-lab)** ⭐6 📅2026-12-22 `Python`
+  > Open experiments on Qwen4-35B-A3B-Unbound for coding, verified repair training and n-gram memory adaptation.
+- **[sihem-gherissi/mini-autograd](https://github.com/sihem-gherissi/mini-autograd)** ⭐4 📅2026-12-21 `Python`
+  > Zero-dependency reverse-mode autograd engine, MLP toolkit, gradient checker, and interactive computational graph visuali
+- **[CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI)** ⭐18 📅2026-12-21
+  > MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-
+
+## ✨ 新发现项目
+
+*最近 3 天首次发现的项目*
+
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐42.5k 📅2026-12-15 `2026-12-25发现` `Python`
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐37.4k 📅2026-12-02 `2026-12-25发现` `Rust`
+  > A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐32.8k 📅2026-12-17 `2026-12-25发现` `Rust`
+  > 无描述
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐20.5k 📅2026-12-09 `2026-12-25发现` `C++`
+  > Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐16.1k 📅2026-12-02 `2026-12-25发现` `C`
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailsca
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐11.6k 📅2026-11-26 `2026-12-25发现` `Python`
+  > f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐11.2k 📅2026-12-17 `2026-12-25发现` `C`
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐10.2k 📅2026-11-27 `2026-12-25发现` `Rust`
+  > Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, a
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐9.3k 📅2026-12-06 `2026-12-25发现` `JavaScript`
+  > Game-Anything: Play Games. Learn Anything
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐9.1k 📅2026-12-12 `2026-12-25发现` `C`
+  > A stupidly fast language for building anything.
+
+---
+
+*报告生成时间: 2026-12-25 00:58:58 · [历史报告](index.md) · [RSS 订阅](../feed.xml) *
+
+      ]]></description>
+    </item>
     <item>
       <title>GitHub 每日报告 - 2026-12-24</title>
       <link>https://github.com/laojiahuo2003/github-daily-report/blob/main/reports/2026-12-24_14-57.md</link>
@@ -3132,352 +3486,6 @@
 ---
 
 *报告生成时间: 2026-12-16 20:00:38 · [历史报告](index.md) · [RSS 订阅](../feed.xml) *
-
-      ]]></description>
-    </item>
-    <item>
-      <title>GitHub 每日报告 - 2026-12-15</title>
-      <link>https://github.com/laojiahuo2003/github-daily-report/blob/main/reports/2026-12-15_15-15.md</link>
-      <guid>https://github.com/laojiahuo2003/github-daily-report/blob/main/reports/2026-12-15_15-15.md</guid>
-      <description><![CDATA[
-# GitHub 每日报告 - 2026-12-15
-
----
-
-## 🏆 今日最佳项目
-
-**[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)**
-
-- ⭐ 总星标：15.9k
-- 🔺 今日增长：+3377
-- 💻 语言：TypeScript
-- 🗂️ 分类：🎨 前端 / UI
-- 📝 简介：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources
-
-## 📊 今日飙升榜
-
-| 排名 | 项目 | 今日增长 | 总⭐ | 语言 | 分类 | 简介 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 🔺3377 | 15.9k | TypeScript | 🎨 前端 / UI | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 / Cross-platform ad |
-| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 🔺1527 | 40.6k | JavaScript | 🤖 AI / LLM | Free, local plugin that keeps tool output out of your coding agent's context win |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 🔺1514 | 105.1k | TypeScript | 🤖 AI / LLM | Open-source AI video editor: edit your own footage, or create and remake any vid |
-| 4 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 🔺768 | 5.2k | Go | 📦 其他 | Open-source, self-hosted customer support desk in a single binary. A lightweight |
-| 5 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 🔺673 | 54.3k | TypeScript | 🤖 AI / LLM | Shannon is an AI pentester for web applications and APIs. It analyzes your sourc |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🔺671 | 272.5k | Python | 🤖 AI / LLM | The agent that grows with you |
-| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 🔺547 | 40.9k | Rust | 📦 其他 | Hundreds of models & providers. One command to find what runs on your hardware. |
-| 8 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 🔺496 | 80.2k | Python | 🤖 AI / LLM | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne |
-| 9 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 🔺174 | 158k | C | 📦 其他 | Display and control your Android device |
-| 10 | [openai/skills](https://github.com/openai/skills) | 🔺95 | 30k | Python | 🤖 AI / LLM | Skills Catalog for Codex |
-| 11 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 🔺85 | 13.3k | Rust | 📦 其他 | Minecraft 26.3 rewritten in Rust. |
-| 12 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 🔺61 | 78.3k | Jupyter Notebook | 🤖 AI / LLM | Examples and guides for using the OpenAI API |
-| 13 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 🔺45 | 42.7k | C++ | 📦 其他 | qBittorrent BitTorrent client |
-
-## 🔥 热门项目 · 按分类
-
-### 🤖 AI / LLM
-
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐105.1k `今日` `TypeScript`
-  > Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free S
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** ⭐40.6k `今日` `JavaScript`
-  > Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%
-- **[openai/skills](https://github.com/openai/skills)** ⭐30k `今日` `Python`
-  > Skills Catalog for Codex
-- **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** ⭐80.2k `今日` `Python`
-  > Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from 
-- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** ⭐54.3k `今日` `TypeScript`
-  > Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** ⭐272.5k `今日` `Python`
-  > The agent that grows with you
-- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** ⭐78.3k `今日` `Jupyter Notebook`
-  > Examples and guides for using the OpenAI API
-- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** ⭐19.9k `本周` `Rust`
-  > Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor
-
-### 🛠️ 开发工具
-
-- **[xtool-org/xtool](https://github.com/xtool-org/xtool)** ⭐18.3k `本周` `Swift`
-  > Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-- **[obra/superpowers](https://github.com/obra/superpowers)** ⭐338k `本月` `Shell`
-  > An agentic skills framework & software development methodology that works.
-
-### 🎨 前端 / UI
-
-- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** ⭐15.9k `今日` `TypeScript`
-  > 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a
-- **[thesysdev/openui](https://github.com/thesysdev/openui)** ⭐23.8k `本周` `TypeScript`
-  > The Open Standard for Generative UI
-
-### 📦 其他
-
-- **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** ⭐5.2k `今日` `Go`
-  > Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatw
-- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** ⭐13.3k `今日` `Rust`
-  > Minecraft 26.3 rewritten in Rust.
-- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** ⭐40.9k `今日` `Rust`
-  > Hundreds of models & providers. One command to find what runs on your hardware.
-- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** ⭐42.7k `今日` `C++`
-  > qBittorrent BitTorrent client
-- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** ⭐158k `今日` `C`
-  > Display and control your Android device
-- **[andrewyng/openworker](https://github.com/andrewyng/openworker)** ⭐23.6k `本周` `Python`
-  > 无描述
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** ⭐47.2k `本月` `Python`
-  > Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[cursor/plugins](https://github.com/cursor/plugins)** ⭐25k `本月` `TypeScript`
-  > Cursor plugin specification and official plugins
-
-## 🌱 新项目速递 · 按分类（近 7 天创建）
-
-### 🤖 AI / LLM
-
-- **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** ⭐6.8k 📅2026-12-10 `Python`
-  > Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs 
-- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** ⭐3.4k 📅2026-12-09 `TypeScript`
-  > LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
-- **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** ⭐2.9k 📅2026-12-10 `Python`
-  > Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** ⭐2.5k 📅2026-12-11 `Python`
-  > ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model
-- **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** ⭐1.4k 📅2026-12-09
-  > Open Factory Spec is an open, declarative specification for building software factories.
-- **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** ⭐1.2k 📅2026-12-09 `Python`
-  > Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth,
-
-### ⚡ 自动化 / 效率
-
-- **[lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)** ⭐694 📅2026-12-12 `JavaScript`
-  > Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
-
-### 🛠️ 开发工具
-
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐1.9k 📅2026-12-12
-  > A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** ⭐1.8k 📅2026-12-10 `TypeScript`
-  > Deterministic simulation and model-based testing. Verify your code.
-- **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** ⭐761 📅2026-12-10 `JavaScript`
-  > Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and pat
-
-### 📚 学习资源
-
-- **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** ⭐3.9k 📅2026-12-09 `Python`
-  > The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie
-
-### 📦 其他
-
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐13.3k 📅2026-12-09 `C++`
-  > Open an app. You're in iOS.
-- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** ⭐1.8k 📅2026-12-11 `C++`
-  > Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
-- **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** ⭐1.6k 📅2026-12-09 `Jupyter Notebook`
-  > Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
-- **[philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet)** ⭐1.6k 📅2026-12-14 `TypeScript`
-  > Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy
-
----
-
-## 🔍 探索发现
-
-*按语言和主题探索的新项目*
-
-### TypeScript 新项目
-
-- **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** ⭐101 📅2026-12-14 `TypeScript`
-  > Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payme
-- **[KrakenMonitor/Ai-illustrator-2026](https://github.com/KrakenMonitor/Ai-illustrator-2026)** ⭐107 📅2026-12-12 `TypeScript`
-  > Adobe Illustrator  – vector graphics and illustration software for creating logos, icons, typography, digital artwork, b
-- **[corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock)** ⭐164 📅2026-12-09 `TypeScript`
-  > CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HI
-- **[brunnojob/stackatlas](https://github.com/brunnojob/stackatlas)** ⭐135 📅2026-12-09 `TypeScript`
-  > Local-first developer control plane & context-switching cockpit. Pick up any project where you left off via the Executio
-- **[FaceOnLive/Face-Recognition-SDK-ReactNative](https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative)** ⭐236 📅2026-12-09 `TypeScript`
-  > FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness de
-- **[soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity)** ⭐234 📅2026-12-14 `TypeScript`
-  > Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against 
-- **[vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)** ⭐89 📅2026-12-14 `TypeScript`
-  > Mesh to hair
-- **[WinkLore/cartoon-shorts-kit](https://github.com/WinkLore/cartoon-shorts-kit)** ⭐79 📅2026-12-12 `TypeScript`
-  > Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Rem
-
-### Python 新项目
-
-- **[ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)** ⭐244 📅2026-12-14 `Python`
-  > Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A bro
-- **[priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook)** ⭐220 📅2026-12-11 `Python`
-  > How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 Decemb
-- **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** ⭐341 📅2026-12-14 `Python`
-  > 无描述
-- **[RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable)** ⭐245 📅2026-12-14 `Python`
-  > Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCo
-- **[FaceOnLive/Face-Liveness-Detection-SDK-Windows](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows)** ⭐237 📅2026-12-09 `Python`
-  > FaceOnLive Face Liveness Detection SDK for Windows: on-premise passive anti-spoofing server (REST API). Detects photo, s
-- **[AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748)** ⭐314 📅2026-12-09 `Python`
-  > NemesIIS-CVE-2026-142748-Exploit
-- **[yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)** ⭐238 📅2026-12-13 `Python`
-  > 无描述
-- **[51bodila/jailbreak-ai](https://github.com/51bodila/jailbreak-ai)** ⭐274 📅2026-12-10 `Python`
-  > Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any ope
-
-### Topic: productivity
-
-- **[SethiRachel/obsidian-onyx](https://github.com/SethiRachel/obsidian-onyx)** ⭐58 📅2026-12-13 `Rust`
-  > Edits markdown notes with linked backlinks, canvas boards and local-first storage in the Windows app Obsidian Onyx.
-- **[cartergrace/daminion](https://github.com/cartergrace/daminion)** ⭐55 📅2026-12-13 `Rust`
-  > Catalogs and tags photos, video and documents with facial recognition, version control and metadata sync in the Windows 
-- **[pratamanandini/texstudio](https://github.com/pratamanandini/texstudio)** ⭐57 📅2026-12-13 `Rust`
-  > TeXstudio; LaTeX editor for the Windows desktop; syntax highlighting, integrated PDF viewer, bibliography and reference 
-- **[cjia703/napa](https://github.com/cjia703/napa)** ⭐56 📅2026-12-13 `Rust`
-  > Napa; wine cellar inventory manager for Windows desktop; bottle tracking, tasting notes and cellar reports. Home collect
-- **[fajarngo/autodesk-flow-production-tracking](https://github.com/fajarngo/autodesk-flow-production-tracking)** ⭐61 📅2026-12-13 `Rust`
-  > Tracks shots, assets and review notes across production pipelines with the Windows desktop client of Autodesk Flow Produ
-- **[clisystems33/topcon-magnet-office](https://github.com/clisystems33/topcon-magnet-office)** ⭐60 📅2026-12-13 `Rust`
-  > Processes survey, CAD and point cloud data across field-to-office workflows in Topcon Magnet Office.
-- **[Gustavojia07/visual-data-tools-datagraph](https://github.com/Gustavojia07/visual-data-tools-datagraph)** ⭐59 📅2026-12-13 `Rust`
-  > Visual Data Tools Datagraph is a charting and data visualization tool for Windows. Supports spreadsheet data import, int
-- **[abigaildigital01/fabfilter-pro-ds](https://github.com/abigaildigital01/fabfilter-pro-ds)** ⭐55 📅2026-12-13 `Rust`
-  > For mixing and mastering engineers, FabFilter Pro-DS is the Windows plugin that detects and reduces sibilance in vocal a
-
-### Topic: machine-learning
-
-- **[Linus-Ma/CryptoPerpML](https://github.com/Linus-Ma/CryptoPerpML)** ⭐89 📅2026-12-14 `Python`
-  > Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch
-- **[Meh4058/crypto-analytics-platform](https://github.com/Meh4058/crypto-analytics-platform)** ⭐111 📅2026-12-09 `HTML`
-  > Crypto Analytics Platform lets you place simulated trades and track wallet values.
-- **[ricky12808/kronos-autotrader-bot](https://github.com/ricky12808/kronos-autotrader-bot)** ⭐110 📅2026-12-09 `HTML`
-  > Kronos Autotrader Bot schedules daily scans, ranks signals and paper-trades top stocks.
-- **[khalid5060/fin-maestro-web-app](https://github.com/khalid5060/fin-maestro-web-app)** ⭐110 📅2026-12-09 `HTML`
-  > Simulate trades and backtest strategies in Fin Maestro Web App.
-- **[nostrface/nostrface](https://github.com/nostrface/nostrface)** ⭐36 📅2026-12-12 `TypeScript`
-  > Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2
-- **[DestroyerGuruChannel/small-data-catalog](https://github.com/DestroyerGuruChannel/small-data-catalog)** ⭐8 📅2026-12-14
-  > A public-domain dataset catalog for small machine-learning projects.
-- **[MediatorFoyer/project-data-shelf](https://github.com/MediatorFoyer/project-data-shelf)** ⭐8 📅2026-12-14
-  > A catalog of public-domain datasets for small machine-learning projects.
-- **[ClientRetort/open-domain-data-index](https://github.com/ClientRetort/open-domain-data-index)** ⭐8 📅2026-12-14
-  > A public-domain data index for small machine-learning projects.
-
-### Topic: artificial-intelligence
-
-- **[MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui)** ⭐224 📅2026-12-11 `CMake`
-  > Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over lo
-- **[pretty021/FaceLookup.online](https://github.com/pretty021/FaceLookup.online)** ⭐28 📅2026-12-14
-  > FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images 
-- **[QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab)** ⭐121 📅2026-12-09
-  > AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.
-- **[PatrolNinjaVelocity/AI-SDK-App-Toolkit](https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit)** ⭐116 📅2026-12-09
-  > AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.
-- **[NavyAccountant/AI-SDK-TypeScript-Toolkit](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit)** ⭐116 📅2026-12-09
-  > AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.
-- **[raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop)** ⭐116 📅2026-12-09
-  > AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
-- **[Baukaalm/ai-era](https://github.com/Baukaalm/ai-era)** ⭐10 📅2026-12-11 `TypeScript`
-  > Open timeline of artificial intelligence since 1700. One YAML file per event, each with sources. People and AI agents co
-- **[hoangquan-ai/Attention-is-All-You-Need](https://github.com/hoangquan-ai/Attention-is-All-You-Need)** ⭐5 📅2026-12-11 `Jupyter Notebook`
-  > Torch implementation of the Transformer architecture from "Attention Is All You Need" (Vaswani et al., 2017).
-
-### Topic: developer-tools
-
-- **[shegongkuAPI/sgk-api-docs](https://github.com/shegongkuAPI/sgk-api-docs)** ⭐168 📅2026-12-09 `Python`
-  > 聚合了百亿级真实泄露数据的查询API
-- **[alandavidlopezaa-commits/pdf-studio-config](https://github.com/alandavidlopezaa-commits/pdf-studio-config)** ⭐137 📅2026-12-10 `HTML`
-  > Fix PDF Studio layout, toolbar, and theme; export to reproduce elsewhere.
-- **[SoloPlay13/touch-copy-desktop-utility](https://github.com/SoloPlay13/touch-copy-desktop-utility)** ⭐136 📅2026-12-10 `HTML`
-  > Browse iPhone messages and photos on Windows - export chats with attachments intact.
-- **[maxmachinfrias-cyber/tango-live-config](https://github.com/maxmachinfrias-cyber/tango-live-config)** ⭐136 📅2026-12-10 `HTML`
-  > Route phone video via External Stream — keep chat and gifts in the browser.
-- **[phuta-pn/odoo-desktop-environment](https://github.com/phuta-pn/odoo-desktop-environment)** ⭐136 📅2026-12-10 `HTML`
-  > Odoo Desktop Environment runs Odoo locally and installs selected modules.
-- **[lavincrin-wq/multilogin-shield](https://github.com/lavincrin-wq/multilogin-shield)** ⭐136 📅2026-12-10 `HTML`
-  > Create separate browser profiles per account — isolate cookies, storage and device signals.
-- **[vtu28174-annu/hello-screen-bypass](https://github.com/vtu28174-annu/hello-screen-bypass)** ⭐136 📅2026-12-10 `HTML`
-  > Clear Windows Hello prompts on Win10/11 x64 — log errors, keep Hello settings.
-- **[abdulrhman-samir1/red-giant-complete](https://github.com/abdulrhman-samir1/red-giant-complete)** ⭐137 📅2026-12-10 `HTML`
-  > Red Giant Complete grades footage, previews looks, generates particle effects.
-
-### Go 新项目
-
-- **[AlexHash847/kernix](https://github.com/AlexHash847/kernix)** ⭐87 📅2026-12-13 `Go`
-  > Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that ru
-- **[Falknat/VoxAuth](https://github.com/Falknat/VoxAuth)** ⭐175 📅2026-12-11 `Go`
-  > Confirm logins and actions on your site from your phone — with one swipe.
-- **[LowerPyromancerLobby/react-todo-list-app](https://github.com/LowerPyromancerLobby/react-todo-list-app)** ⭐107 📅2026-12-10 `Go`
-  > React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter,
-- **[FabledUrchinPrevail/chatgpt-credentials-universal](https://github.com/FabledUrchinPrevail/chatgpt-credentials-universal)** ⭐30 📅2026-12-12 `Go`
-  > A tool to manage and utilize OpenAI C h a t G P T access credentials.
-- **[mrahmadt/footbridge](https://github.com/mrahmadt/footbridge)** ⭐26 📅2026-12-11 `Go`
-  > Menu-bar app that gives MCP clients, such as Claude and ChatGPT, per-client access to Messages, Mail, Calendar, Reminder
-- **[Brickpelocate/auslogics-boostspeed2026](https://github.com/Brickpelocate/auslogics-boostspeed2026)** ⭐35 📅2026-12-12 `Go`
-  > Auslogics BoostSpeed 14 (2026) – Advanced PC optimization and tune-up software for cleaning junk files, improving Window
-- **[aveigavazquez/dns-bypass-check](https://github.com/aveigavazquez/dns-bypass-check)** ⭐19 📅2026-12-12 `Go`
-  > Pi-hole not blocking ads on Android, smart TVs or some devices? Detects every way your network lets devices bypass Pi-ho
-- **[AbjurerSucceed/cinema-4d-Latest2026-AI](https://github.com/AbjurerSucceed/cinema-4d-Latest2026-AI)** ⭐20 📅2026-12-12 `Go`
-  > Maxon Cinema 4D 2027.1 (2026) – Professional 3D modeling, animation, simulation and rendering software for motion graphi
-
-### Rust 新项目
-
-- **[dmoliveira/scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust)** ⭐89 📅2026-12-13 `Rust`
-  > Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D
-- **[salihcantekin/rbs](https://github.com/salihcantekin/rbs)** ⭐74 📅2026-12-12 `Rust`
-  > Open-source live streaming and recording studio written in Rust. Scenes, sources, audio mixer, vertical canvas, multi-tr
-- **[sumjainceo/bitcode](https://github.com/sumjainceo/bitcode)** ⭐122 📅2026-12-14 `Rust`
-  > Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bi
-- **[artrayrayray/twithdraw](https://github.com/artrayrayray/twithdraw)** ⭐110 📅2026-12-13 `Rust`
-  > Withdraw-only Tornado Cash Classic client over Tor
-- **[masterhej/cybercenter](https://github.com/masterhej/cybercenter)** ⭐85 📅2026-12-12 `Rust`
-  > High-DPI Linux terminal control wall with Kitty GPU graphics, keyless live global feeds, 6-page system telemetry, and re
-- **[ahmtsahin/pc-aquarium](https://github.com/ahmtsahin/pc-aquarium)** ⭐173 📅2026-12-09 `Rust`
-  > Every program running on your PC is a fish. A live wallpaper for Windows, macOS and Linux, written in Rust.
-- **[second-light/Sidelight](https://github.com/second-light/Sidelight)** ⭐91 📅2026-12-11 `Rust`
-  > Sideload apps onto your iOS devices from Mac or Windows. Big updates in seconds, apps kept signed while your phone is aw
-- **[burrowbrawlerpour/ahk-v2-tool](https://github.com/burrowbrawlerpour/ahk-v2-tool)** ⭐94 📅2026-12-10 `Rust`
-  > AutoHotkey v2 is an open-source, object-oriented scripting language and runtime engine for Windows that automates GUI wo
-
-### Topic: automation
-
-- **[devayu82-debug/supabase-deployment-pipeline](https://github.com/devayu82-debug/supabase-deployment-pipeline)** ⭐135 📅2026-12-10 `HTML`
-  > Promote validated Supabase migrations through dev, staging, production via preview branches.
-- **[MyLConstruccion/tinfoil-dotfiles-config](https://github.com/MyLConstruccion/tinfoil-dotfiles-config)** ⭐135 📅2026-12-10 `HTML`
-  > Prepare Windows Tinfoil and filter installed Switch titles with PowerShell.
-- **[adarshvishwakarma90280-droid/raid-shadow-legends-trainer](https://github.com/adarshvishwakarma90280-droid/raid-shadow-legends-trainer)** ⭐136 📅2026-12-10 `HTML`
-  > Reset champion cooldowns and automate dungeon runs with Raid Shadow Legends Trainer
-- **[kakulisaree-alt/twinmotion-deployment-environment](https://github.com/kakulisaree-alt/twinmotion-deployment-environment)** ⭐135 📅2026-12-10 `HTML`
-  > Adjust sun position and edit materials to update Twinmotion shadows and reflections.
-- **[gameplay2842008-ux/so-vits-svc-desktop-utility](https://github.com/gameplay2842008-ux/so-vits-svc-desktop-utility)** ⭐135 📅2026-12-10 `HTML`
-  > Convert source vocals into target voices while preserving pitch and intonation.
-- **[HsckLeon/ptc-mathcad-environment](https://github.com/HsckLeon/ptc-mathcad-environment)** ⭐136 📅2026-12-10 `HTML`
-  > Solve and plot engineering equations in Mathcad worksheets as inputs change
-- **[yuvray56/moho-desktop-utility](https://github.com/yuvray56/moho-desktop-utility)** ⭐135 📅2026-12-10 `HTML`
-  > Preview and adjust PowerShell commands before Moho runs Windows.
-- **[lukennendy2222-sudo/slate-digital-all-access-pass](https://github.com/lukennendy2222-sudo/slate-digital-all-access-pass)** ⭐136 📅2026-12-10 `HTML`
-  > Build custom channel strips and shape bus dynamics in Slate Digital All Access Pass.
-
-## ✨ 新发现项目
-
-*最近 3 天首次发现的项目*
-
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐26.9k 📅2026-12-02 `2026-12-15发现` `Rust`
-  > A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI
-- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐17k 📅2026-12-05 `2026-12-15发现` `HLSL`
-  > LarpCity main repository.
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐16.8k 📅2026-11-16 `2026-12-15发现` `Rust`
-  > Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript,
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** ⭐11.9k 📅2026-11-17 `2026-12-15发现` `Python`
-  > The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐10.4k 📅2026-12-06 `2026-12-15发现` `HLSL`
-  > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐9.3k 📅2026-11-25 `2026-12-15发现` `Rust`
-  > Visual Studio Code, rebuilt in Rust
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐8.8k 📅2026-11-27 `2026-12-15发现` `Rust`
-  > Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, a
-- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐8.4k 📅2026-11-25 `2026-12-15发现` `Assembly`
-  > Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐8.1k 📅2026-11-26 `2026-12-15发现` `Python`
-  > f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐7.6k 📅2026-11-21 `2026-12-15发现` `Rust`
-  > Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and pr
-
----
-
-*报告生成时间: 2026-12-15 15:15:33 · [历史报告](index.md) · [RSS 订阅](../feed.xml) *
 
       ]]></description>
     </item>
