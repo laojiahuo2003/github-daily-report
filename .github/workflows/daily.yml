@@ -20,11 +20,20 @@ jobs:
         with:
           token: ${{ github.token }}
       
-      - name: Delete old reports (2 months ago)
+      - name: Delete old reports (older than 60 days)
         run: |
-          find reports/ -name "*.md" -type f -mtime +60 -delete || true
-          find reports/ -name "*.json" -type f -mtime +60 -delete || true
-          echo "Deleted reports older than 60 days"
+          # 按文件名日期删：checkout 后所有文件 mtime 都是"现在"，-mtime 永远删不掉
+          # 文件名格式 reports/YYYY-MM-DD_HH-MM.md|json（北京时间）
+          cutoff=$(TZ=Asia/Shanghai date -d '60 days ago' +%Y-%m-%d)
+          deleted=0
+          for f in reports/20*.md reports/20*.json; do
+            [ -e "$f" ] || continue
+            if [[ "$(basename "$f" | cut -c1-10)" < "$cutoff" ]]; then
+              rm -f "$f"
+              deleted=$((deleted + 1))
+            fi
+          done
+          echo "Deleted $deleted report files dated before $cutoff (60 days ago)"
       
       - name: Set up Python
         uses: actions/setup-python@v5
